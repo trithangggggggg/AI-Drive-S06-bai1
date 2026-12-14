@@ -1,0 +1,51 @@
+:root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #07142d; background: #f7f9fc; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .65; }
+.site-header { background: #fff; border-bottom: 1px solid #dbe3ec; }
+.header-inner { max-width: 1120px; margin: auto; padding: 0 20px; min-height: 68px; display: flex; align-items: center; gap: 48px; flex-wrap: wrap; }
+.brand { color: #b3121b; font-size: 20px; font-weight: 700; white-space: nowrap; }
+.navigation { display: flex; flex-wrap: wrap; gap: 32px; }
+.navigation button { border: 0; border-bottom: 3px solid transparent; background: transparent; color: #07142d; padding: 22px 0 18px; white-space: nowrap; }
+.navigation button.active { color: #b3121b; border-bottom-color: #b3121b; font-weight: 600; }
+.container { max-width: 1120px; margin: 0 auto; padding: 34px 20px 60px; }
+h1 { margin: 0 0 20px; font-size: 32px; line-height: 1.25; }
+h2 { margin: 0 0 12px; font-size: 20px; line-height: 1.3; overflow-wrap: anywhere; }
+p { margin: 0 0 8px; }
+.date-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.date-picker { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid #cbd6e4; border-radius: 8px; background: #fff; }
+.date-picker { position: relative; cursor: pointer; }
+.date-control { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+.date-control input[type='date'] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.date-control input::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: auto; height: auto; cursor: pointer; }
+.date-picker:focus-within, .booking-form .date-control:focus-within { outline: 2px solid #b3121b; outline-offset: 3px; }
+.date-picker .date-control { position: static; }
+.muted { color: #536176; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card, .panel { min-width: 0; background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 20px; }
+.card { display: flex; flex-direction: column; align-items: flex-start; overflow-wrap: anywhere; }
+.card p { line-height: 1.5; }
+.card .button { margin-top: 14px; }
+.reserved-times { margin: 0; padding: 0; list-style: none; line-height: 1.6; }
+.button { border-radius: 8px; padding: 9px 16px; font-weight: 600; }
+.button-primary { color: #fff; background: #b3121b; border: 1px solid #b3121b; }
+.button-primary:hover:not(:disabled) { background: #921016; }
+.button-outline { color: #b3121b; background: #fff; border: 1px solid #b3121b; }
+.button-outline:hover:not(:disabled) { background: #fff4f4; }
+.status { display: inline-block; border-radius: 999px; padding: 4px 12px; font-size: 13px; margin-top: 2px; }
+.status-booked { color: #166534; background: #dcfce7; }
+.status-cancelled { color: #475569; background: #e2e8f0; }
+.message { padding: 10px 14px; border-radius: 8px; margin-bottom: 16px; }
+.message-error { color: #991b1b; background: #fee2e2; }
+.message-success { color: #166534; background: #dcfce7; }
+.booking-form { max-width: 560px; display: grid; gap: 16px; }
+.booking-form label { display: grid; gap: 6px; font-weight: 600; }
+.booking-form input, .booking-form select { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid #cbd6e4; border-radius: 8px; background: #fff; color: #07142d; }
+.booking-form .date-control { padding: 10px 12px; border: 1px solid #cbd6e4; border-radius: 8px; background: #fff; font-weight: 400; }
+.time-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.booking-form > .button { justify-self: start; }
+.booking-form .message { margin: 0; }
+@media (max-width: 800px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .header-inner { gap: 2px; padding-top: 14px; } .brand { width: 100%; } .navigation { gap: 22px; } .navigation button { padding: 12px 0; } .container { padding-top: 26px; } h1 { font-size: 28px; } .card-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; } .date-picker { max-width: 100%; } }
